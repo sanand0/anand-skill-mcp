@@ -1,0 +1,5 @@
+name = "anand-skill-mcp"
+main = "index.ts"
+compatibility_date = "2026-07-31"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true

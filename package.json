@@ -1,0 +1,19 @@
+{
+  "name": "anand-skill-mcp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "uv run build.py",
+    "dev": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
+    "check": "npm run build && wrangler deploy --dry-run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.0.0",
+    "agents": "0.20.1",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "wrangler": "4.117.0"
+  }
+}
