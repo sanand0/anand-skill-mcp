@@ -1,16 +1,16 @@
 # Anand Skills MCP
 
-A public, stateless Cloudflare Worker exposing selected local `SKILL.md` files as MCP tools. Each tool's description comes from the skill front matter and calling it returns the complete skill.
+A public, stateless Cloudflare Worker exposing local `SKILL.md` files as MCP tools. Each tool's description comes from the skill front matter and calling it returns the complete skill.
 
 ## Build
 
-Edit `SKILLS` in `build.py`, then run from any directory:
+Run from any directory:
 
 ```bash
 uv run ~/anand-skill-mcp/build.py
 ```
 
-This regenerates the embedded `index.ts`. No skill files are needed at deploy time.
+This finds skills in the immediate child directories of `~/code/scripts/agents` and `~/code/blog/pages/skills`, then regenerates the embedded `index.ts`. No skill files are needed at deploy time.
 
 ## Run and deploy
 
