@@ -17,8 +17,11 @@ This finds skills in the immediate child directories of `~/code/scripts/agents` 
 ```bash
 npm install --no-package-lock
 npm run dev       # http://localhost:8787/mcp
+npm run check     # build and validate without deploying
 npm run deploy    # https://anand-skill-mcp.sanand.workers.dev/mcp
 ```
+
+The project uses Cloudflare's `cf` CLI; Wrangler remains a development dependency because `cf` uses it to bundle and run this Worker.
 
 Use the deployed `https://anand-skill-mcp.sanand.workers.dev/mcp` URL as a custom connector in an MCP client.
 

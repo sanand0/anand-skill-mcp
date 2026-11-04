@@ -1,5 +1,16 @@
 # Prompts
 
+## Migrate to cf, 04 Nov 2026
+
+<!--
+cd ~/code/anand-skill-mcp
+codex --model gpt-6.1-terra --config model_reasoning_effort=medium
+-->
+
+Migrate from wrangler to `cf` CLI. Remove unnecessary dependencies. Test and commit.
+
+<!-- codex resume 01a1a6ad-d460-78e1-8aa7-37f7f4aff3ef -->
+
 ## Dynamically update skills, 26 Aug 2026
 
 <!--
