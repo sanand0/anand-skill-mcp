@@ -1,31 +1,10 @@
-# Anand Skills MCP
+# Anand Skills MCP (retired)
 
-A public, stateless Cloudflare Worker exposing local `SKILL.md` files as MCP tools. Each tool's description comes from the skill front matter and calling it returns the complete skill.
+This project has been replaced by [Anand's Skills](https://github.com/sanand0/skills).
 
-## Build
+Use that repository for the current skills and [installation instructions](https://github.com/sanand0/skills/blob/main/INSTALLATION.md).
 
-Run from any directory:
-
-```bash
-uv run ~/anand-skill-mcp/build.py
-```
-
-This finds skills in the immediate child directories of `~/code/scripts/agents` and `~/code/blog/pages/skills`, then regenerates the embedded `index.ts`. No skill files are needed at deploy time.
-
-## Run and deploy
-
-```bash
-npm install --no-package-lock
-npm run dev       # http://localhost:8787/mcp
-npm run check     # build and validate without deploying
-npm run deploy    # https://anand-skill-mcp.sanand.workers.dev/mcp
-```
-
-The project uses Cloudflare's `cf` CLI; Wrangler remains a development dependency because `cf` uses it to bundle and run this Worker.
-
-Use the deployed `https://anand-skill-mcp.sanand.workers.dev/mcp` URL as a custom connector in an MCP client.
-
-This server has no authentication. Include only skills safe to publish.
+The Cloudflare Worker was deleted on 14 December 2026. The MCP endpoint is no longer available. This repository is retained for historical reference only.
 
 <!--
 
